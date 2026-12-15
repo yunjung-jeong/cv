@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Yunjung Jeong</title>
-  <meta name="description" content="Yunjung Jeong — B.S. candidate at DGIST. Research interests in radar, signal processing, artificial intelligence, and ISAC, with current work in drone sensing simulation and experiments." />
+  <meta name="description" content="Yunjung Jeong — B.S. candidate at DGIST. Research interests in radar, signal processing, artificial intelligence, and ISAC, with current work on a ray-traced digital twin for drone radar and SDR measurements." />
   <meta name="color-scheme" content="light dark" />
 
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Yunjung Jeong" />
-  <meta property="og:description" content="B.S. candidate at DGIST. Radar, signal processing, artificial intelligence, and ISAC. Current research in drone sensing simulation and SDR experiments." />
+  <meta property="og:description" content="B.S. candidate at DGIST. Radar, signal processing, artificial intelligence, and ISAC. Current research on a ray-traced digital twin for drone radar and SDR measurements." />
 
   <script>
     // Runs before first paint so the page never flashes the wrong ground.
@@ -111,7 +111,7 @@
       <div class="colophon">
         <p>DGIST &middot; Daegu &middot; Republic&nbsp;of&nbsp;Korea</p>
         <p class="colophon-foot">
-          <span>Last revised October 2026</span>
+          <span>Last revised December 2026</span>
           <button type="button" class="icon-btn" id="themeToggle"
                   aria-pressed="false" aria-label="Switch to the dark theme">
             <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none"
@@ -145,7 +145,7 @@
           </p>
           <nav class="intro-links" aria-label="Research highlights">
             <a href="#publications">Publications</a>
-            <a href="#drone-sensing">Drone sensing research</a>
+            <a href="#drone-sensing">Drone radar research</a>
           </nav>
         </div>
       </div>
@@ -157,15 +157,15 @@
         <div class="grid-row standfirst">
           <p class="margin-label">Currently</p>
           <p class="standfirst-text">
-            My current focus is <b>ISAC and drone sensing</b>, combining RF propagation
-            simulations with SDR measurements.
+            My current focus is <b>drone radar sensing</b>: a ray-traced digital twin of
+            drones and their surroundings, combined with SDR measurements.
           </p>
         </div>
 
         <ul class="topics">
           <li>
             <span class="topic-tag">Radar &amp; RF</span>
-            <span class="topic-body">Passive radar, drone sensing and contactless
+            <span class="topic-body">Passive radar, drone sensing, and contactless
             vital-sign monitoring.</span>
           </li>
           <li>
@@ -174,8 +174,13 @@
           </li>
           <li>
             <span class="topic-tag">AI · ML</span>
-            <span class="topic-body">Learning methods for sensing, detection and
+            <span class="topic-body">Learning methods for sensing, detection, and
             classification.</span>
+          </li>
+          <li>
+            <span class="topic-tag">Simulation</span>
+            <span class="topic-body">Electromagnetic scattering (physical optics, method of
+            moments) and ray-traced radio scenes.</span>
           </li>
         </ul>
       </section>
@@ -307,9 +312,13 @@
               <li><b>IoTJ experimental support.</b> Assisted with USRP setup and preliminary
                 signal checks for passive Wi-Fi vital-sign sensing experiments supporting
                 the <a href="#journal-1">IoTJ paper [J1]</a>.</li>
+              <li><b>Drone radar simulation.</b> Building a ray-traced digital twin for drone
+                radar: physical-optics and method-of-moments scattering of a quadcopter and its
+                rotors, NVIDIA Sionna RT scenes of the campus and its district, and FMCW
+                micro-Doppler synthesis. <a href="#drone-sensing">Research project</a>.</li>
               <li><b>Drone sensing experiments.</b> Conducted measurements with a
                 <span class="mono">USRP X410</span> and a <span class="mono">DJI Matrice 4E</span>;
-                data analysis is in progress. <a href="#drone-sensing">Research project</a>.</li>
+                data analysis is in progress.</li>
             </ul>
           </div>
         </article>
@@ -326,7 +335,7 @@
               <li><b>C-V2X sidelink measurement.</b> Set up the Linux environment for the
                 OBU and RSU hardware and carried out field experiments on real-time video
                 transmission over 5G C-V2X sidelink in a V2I scenario, measuring RSSI,
-                estimated SNR, block error rate (BLER) and throughput for the JCCI 2025 paper.</li>
+                estimated SNR, block error rate (BLER), and throughput for the JCCI 2025 paper.</li>
             </ul>
           </div>
         </article>
@@ -385,13 +394,15 @@
         <h2><span>Projects</span></h2>
 
         <article class="entry" id="drone-sensing">
-          <p class="entry-meta"><span class="mono-tag">Sionna RT</span><span class="mono-tag">USRP X410</span><span class="mono-tag">Ongoing</span></p>
+          <p class="entry-meta"><span class="mono-tag">Sionna RT</span><span class="mono-tag">PO · MoM</span><span class="mono-tag">USRP X410</span><span class="mono-tag">Ongoing</span></p>
           <div class="entry-body">
-            <h3 class="entry-title">Drone Sensing Simulation and Experiments</h3>
+            <h3 class="entry-title">Drone Radar Digital Twin</h3>
             <p class="para small">
-              Exploring ISAC for drone sensing through RF propagation simulations in
-              NVIDIA Sionna RT and SDR measurements. Simulation work and experimental
-              data analysis are ongoing.
+              Building a ray-traced digital twin for drone radar: physical-optics and
+              full-wave (method of moments) scattering of the airframe and spinning rotors,
+              NVIDIA Sionna RT scenes rebuilt from public maps and photos, and GPU-accelerated
+              FMCW micro-Doppler synthesis. Measurements with a USRP X410 and a DJI
+              Matrice 4E are being analyzed.
             </p>
             <p class="project-links">
               <a href="https://yunjung-jeong.github.io/Sionna-RT-Simulation/"
@@ -443,30 +454,31 @@
 
         <dl class="skills">
           <dt>Wireless &amp; RF</dt>
-          <dd>Passive radar sensing, SDR-based RF measurements, drone sensing simulation
-            and experiments, C-V2X sidelink measurement.</dd>
+          <dd>Passive radar sensing, SDR-based RF measurements, drone radar simulation
+            and measurements, and C-V2X sidelink measurement.</dd>
 
           <dt>Signal processing</dt>
-          <dd>Cross-ambiguity processing and Range&ndash;Doppler mapping, phase-based
-            sensing, clutter and background removal, FFT&nbsp;/&nbsp;STFT.</dd>
+          <dd>Cross-ambiguity processing and Range&ndash;Doppler mapping, FMCW and
+            micro-Doppler analysis, phase-based sensing, clutter and background removal,
+            and FFT&nbsp;/&nbsp;STFT.</dd>
 
           <dt>Instruments</dt>
-          <dd>Software-defined radio — <span class="mono">USRP X410</span>,
+          <dd>Software-defined radio — <span class="mono">USRP X410</span> and
             <span class="mono">USRP-2921</span>.</dd>
 
           <dt>Simulation</dt>
-          <dd><span class="mono">NVIDIA Sionna RT</span> — RF propagation and sensing
-            simulation.</dd>
+          <dd><span class="mono">NVIDIA Sionna RT</span> — ray-traced radio scenes;
+            electromagnetic scattering with physical optics and the method of moments.</dd>
 
           <dt>Programming</dt>
-          <dd>Python, C/C++, Git, Linux.</dd>
+          <dd>Python, C/C++, Git, and Linux.</dd>
         </dl>
       </section>
 
       <footer class="imprint">
         <div>
           <p>Yunjung Jeong &middot; Curriculum Vitae</p>
-          <p>Last revised October 2026 &middot;
+          <p>Last revised December 2026 &middot;
             <a href="https://github.com/yunjung-jeong/cv" target="_blank" rel="noopener">Source on GitHub</a></p>
         </div>
       </footer>
